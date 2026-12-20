@@ -19,6 +19,7 @@ export interface Project {
     arrow: string;
   };
   href: string;
+  technologies: string[];
 }
 
 export interface ProjectCardProps {

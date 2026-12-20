@@ -1,61 +1,21 @@
 "use client";
-import { useState, type FormEvent } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { FormErrors } from "@/app/types";
+import { useContactForm } from "@/app/hooks/useContactForm";
 
 export default function ContactForm() {
-  const [errors, setErrors] = useState<FormErrors>({});
-  const [sending, setSending] = useState(false);
-
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-    const form = event.currentTarget;
-
-    const name = form.elements.namedItem("name");
-    const email = form.elements.namedItem("email");
-    const message = form.elements.namedItem("message");
-
-    if (
-      !(name instanceof HTMLInputElement) ||
-      !(email instanceof HTMLInputElement) ||
-      !(message instanceof HTMLInputElement)
-    ) {
-      return;
-    }
-
-    const nextErrors: FormErrors = {};
-
-    if (!name.value.trim()) {
-      nextErrors.name = "Please enter your name.";
-    }
-
-    if (!email.value.trim() || !email.validity.valid) {
-      nextErrors.email = "Please enter a valid email address.";
-    }
-
-    if (!message.value.trim()) {
-      nextErrors.message = "Please enter your message.";
-    }
-
-    if (Object.keys(nextErrors).length > 0) {
-      event.preventDefault();
-      setErrors(nextErrors);
-      return;
-    }
-
-    setErrors({});
-    setSending(true);
-  };
+  const { errors, sending, clearError, handleSubmit } = useContactForm();
 
   return (
     <form
-      action="mailto:TU_EMAIL"
+      action="https://api.web3forms.com/submit"
       method="POST"
-      encType="text/plain"
       noValidate
       onSubmit={handleSubmit}
       aria-label="Contact form"
       className="mt-8 rounded border border-white/15 bg-[#080b13]/60 p-6 backdrop-blur-xl"
     >
+      <input type="hidden" name="access_key" value="89af537d-e74b-49a6-b52a-0347b86ff2f3" />
+      <input type="hidden" name="redirect" value="https://yourwebsite.com/thanks.html"></input>
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
         <div className="relative">
           <div className="mb-4 flex items-center">
@@ -88,7 +48,7 @@ export default function ContactForm() {
             placeholder="Enter your name"
             aria-invalid={Boolean(errors.name)}
             aria-describedby={errors.name ? "name-error" : undefined}
-            onChange={() => setErrors((prev) => ({ ...prev, name: undefined }))}
+            onChange={() => clearError("name")}
             className="mt-4 w-full cursor-pointer rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-orange-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-orange-400"
           />
           {errors.name && (
@@ -133,9 +93,7 @@ export default function ContactForm() {
             placeholder="your@email.com"
             aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? "email-error" : undefined}
-            onChange={() =>
-              setErrors((prev) => ({ ...prev, email: undefined }))
-            }
+           onChange={() => clearError("email")}
             className="mt-4 w-full cursor-pointer rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-violet-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-violet-400"
           />
           {errors.email && (
@@ -179,9 +137,7 @@ export default function ContactForm() {
             placeholder="Tell me about your idea..."
             aria-invalid={Boolean(errors.message)}
             aria-describedby={errors.message ? "message-error" : undefined}
-            onChange={() =>
-              setErrors((prev) => ({ ...prev, message: undefined }))
-            }
+            onChange={() => clearError("message")}
             className="mt-4 w-full cursor-pointer rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-emerald-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-emerald-400"
           />
           {errors.message && (

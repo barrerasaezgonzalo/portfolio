@@ -1,5 +1,6 @@
 import type { Project } from "@/app/types";
-import { TrendingUp, BrainCircuit, Sparkles } from "lucide-react";
+import { TrendingUp, BrainCircuit, Sparkles, ShieldCheck } from "lucide-react";
+
 export const projects: Project[] = [
   {
     name: "Rise",
@@ -16,6 +17,7 @@ export const projects: Project[] = [
       arrow: "group-hover:text-orange-400",
     },
     href: "https://github.com/barrerasaezgonzalo/rise",
+    technologies: ["Artificial Intelligence", "TypeScript", "Lucide", "React"],
   },
   {
     name: "Talo",
@@ -32,6 +34,7 @@ export const projects: Project[] = [
       arrow: "group-hover:text-emerald-300",
     },
     href: "https://github.com/barrerasaezgonzalo/talo",
+    technologies: ["Next", "REST APIs", "Vercel", "Tailwind CSS"],
   },
   {
     name: "Refine",
@@ -48,6 +51,24 @@ export const projects: Project[] = [
       arrow: "group-hover:text-indigo-300",
     },
     href: "https://github.com/barrerasaezgonzalo/refine",
+    technologies: ["Local Storage", "Optimistic UI", "React Context API"],
+  },
+  {
+    name: "Password Security API",
+    description:
+      "A REST API that generates cryptographically secure passwords and evaluates password strength.",
+    category: "Backend & Security",
+    icon: ShieldCheck,
+    colors: {
+      background: "from-blue-500/25 to-cyan-500/5",
+      border: "hover:border-blue-500/70",
+      shadow: "hover:shadow-blue-500/15",
+      icon: "text-blue-400 border-blue-500/30 bg-blue-500/10 group-hover:bg-blue-500/20 group-hover:border-blue-400/60",
+      category: "text-blue-400/90",
+      arrow: "group-hover:text-blue-400",
+    },
+    href: "https://github.com/barrerasaezgonzalo/password-security-api",
+    technologies: ["Python", "FastAPI", "Pydantic", "uvicorn"],
   },
 ];
 
@@ -58,12 +79,17 @@ export const technologies = [
   "Next.js",
   "Tailwind CSS",
   "Node.js",
+  "Lucide",
   "Supabase",
   "Vercel",
-  "Github",
-  "APIs",
+  "GitHub",
+  "REST APIs",
   "Artificial Intelligence",
   "Local Storage",
   "Optimistic UI",
+  "React Context API",
   "Python",
+  "FastAPI",
+  "Pydantic",
+  "Uvicorn"
 ];

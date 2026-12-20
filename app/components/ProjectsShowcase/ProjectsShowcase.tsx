@@ -29,7 +29,7 @@ export default function ProjectsShowcase() {
 
         <section
           aria-label="Featured projects"
-          className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
+          className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
         >
           {projects.map((project, index) => (
             <ProjectCard key={project.name} project={project} index={index} />
