@@ -15,7 +15,7 @@ export default function ContactForm() {
       className="mt-8 rounded border border-white/15 bg-[#080b13]/60 p-6 backdrop-blur-xl"
     >
       <input type="hidden" name="access_key" value="89af537d-e74b-49a6-b52a-0347b86ff2f3" />
-      <input type="hidden" name="redirect" value="https://yourwebsite.com/thanks.html"></input>
+      <input type="hidden" name="redirect" value="https://portfolio-5lcr.vercel.app/"></input>
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
         <div className="relative">
           <div className="mb-4 flex items-center">
