@@ -31,7 +31,7 @@ export function useScrambleText(text: string, delay = 0) {
           if (interval) clearInterval(interval);
           setDisplay(text);
         }
-      }, 35);
+      }, 50);
     }, delay);
 
     return () => {

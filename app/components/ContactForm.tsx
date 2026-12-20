@@ -12,10 +12,18 @@ export default function ContactForm() {
       noValidate
       onSubmit={handleSubmit}
       aria-label="Contact form"
-      className="mt-8 rounded border border-white/15 bg-[#080b13]/60 p-6 backdrop-blur-xl"
+      className="mt-8 rounded-xl border border-white/15 bg-[#080b13]/60 p-6 backdrop-blur-xl"
     >
-      <input type="hidden" name="access_key" value="89af537d-e74b-49a6-b52a-0347b86ff2f3" />
-      <input type="hidden" name="redirect" value="https://portfolio-5lcr.vercel.app/"></input>
+      <input
+        type="hidden"
+        name="access_key"
+        value="89af537d-e74b-49a6-b52a-0347b86ff2f3"
+      />
+      <input
+        type="hidden"
+        name="redirect"
+        value={`${process.env.NEXT_PUBLIC_SITE_URL}/?success=true`}
+      />
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
         <div className="relative">
           <div className="mb-4 flex items-center">
@@ -93,7 +101,7 @@ export default function ContactForm() {
             placeholder="your@email.com"
             aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? "email-error" : undefined}
-           onChange={() => clearError("email")}
+            onChange={() => clearError("email")}
             className="mt-4 w-full cursor-pointer rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-violet-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-violet-400"
           />
           {errors.email && (

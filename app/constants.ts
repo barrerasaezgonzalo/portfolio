@@ -91,5 +91,5 @@ export const technologies = [
   "Python",
   "FastAPI",
   "Pydantic",
-  "Uvicorn"
+  "Uvicorn",
 ];

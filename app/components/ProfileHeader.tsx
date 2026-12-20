@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function ProfileHeader() {
   return (
-    <header className="relative mb-6 max-w-6xl">
+    <header className="relative mb-6 max-w-6xl space-y-4">
       <Image
         width={176}
         height={176}
@@ -17,25 +17,23 @@ export default function ProfileHeader() {
         <Terminal
           size={32}
           aria-hidden="true"
-          className="shrink-0 md:h-12.5 md:w-12.5"
+          className="shrink-0 md:h-12.5 md:w-12.5 text-emerald-300/70 animate-[pulse_2s_ease-in-out_infinite]"
         />
         <ScrambleText text="Gonzalo" delay={0} />
-        <span className="pl-1 text-sky-300 md:pl-4">
-          <ScrambleText text="Barrera." delay={0} />
+        <span className="text-sky-300 md:pl-4">
+          <ScrambleText text="Barrera" delay={0} />
         </span>
       </h1>
 
-      <h2 className="flex flex-wrap items-center gap-2 text-3xl font-bold tracking-tight md:flex-nowrap md:text-6xl">
-        <span className="inline-block origin-left transition-transform duration-200 hover:scale-x-110">
-          Software
-        </span>
+      <h2 className="flex flex-wrap items-center gap-2 text-3xl font-bold tracking-tight md:flex-nowrap md:text-5xl">
+        <span className="inline-block origin-left ">Software</span>
 
-        <span className="inline-block origin-left pl-1 text-orange-300 transition-transform duration-200 hover:scale-x-110 md:pl-4">
+        <span className="inline-block origin-left pl-1 text-orange-400">
           Engineer.
         </span>
       </h2>
 
-      <p className="mt-4 max-w-2xl text-base leading-relaxed text-gray-300 md:text-xl">
+      <p className="max-w-3xl text-base leading-relaxed text-gray-300 md:text-xl">
         I’m open to new opportunities and collaborations. I help teams and
         businesses turn ideas into reliable digital products through software
         engineering and technology.

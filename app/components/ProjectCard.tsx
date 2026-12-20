@@ -10,7 +10,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`${project.name}: ${project.description}. Opens in a new tab.`}
-      className={`group relative flex min-h-65 cursor-pointer flex-col overflow-hidden rounded-2xl border border-white/15 bg-linear-to-br ${project.colors.background} ${project.colors.border} bg-black/45 px-6 py-4 shadow-2xl backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 hover:bg-black/65 focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-sky-300 ${project.colors.shadow}`}
+      className={`group relative flex min-h-65 cursor-pointer flex-col overflow-hidden rounded-2xl border border-white/15 bg-linear-to-br ${project.colors.background} ${project.colors.border} bg-black/45 px-6 pt-4 pb-2 shadow-2xl backdrop-blur-xl transition-all duration-500 hover:-translate-y-2 hover:bg-black/65 focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-sky-300 ${project.colors.shadow}`}
     >
       <span
         aria-hidden="true"
@@ -42,7 +42,6 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
         </p>
 
         <div aria-hidden="true" className="border-t border-white/10 pt-4">
-
           <div className="flex items-center justify-between">
             <span className="text-xs text-gray-400 transition-colors group-hover:text-white">
               Explore project
@@ -55,10 +54,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
           </div>
           <div className="flex flex-wrap gap-2 pt-4 ">
             {project.technologies.map((tech) => (
-              <span
-                key={tech}
-                className="text-xs text-gray-500"
-              >
+              <span key={tech} className="text-xs text-gray-500">
                 {tech}
               </span>
             ))}

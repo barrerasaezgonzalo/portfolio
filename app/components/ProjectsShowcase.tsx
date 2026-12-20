@@ -23,7 +23,7 @@ export default function ProjectsShowcase() {
 
       <section
         aria-label="Portfolio"
-        className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col justify-start px-4 pt-8 pb-8 sm:px-6 md:px-12"
+        className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col justify-start px-4 pt-4 md:pt-12 pb-8 sm:px-6 md:px-12"
       >
         <ProfileHeader />
 
