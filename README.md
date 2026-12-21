@@ -99,7 +99,7 @@ Production URL: https://portfolio-5lcr.vercel.app
 
 I'm always interested in connecting with people, exploring new opportunities, and collaborating on meaningful projects.
 
-- **GitHub:** https://github.com/barrerasaezgonzalo
+- **GitHub:** https://github.com/barrerasaezgonzalo/
 - **LinkedIn:** https://www.linkedin.com/in/gonzalo-barrera-saez/
 
 ---
