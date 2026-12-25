@@ -1,4 +1,4 @@
-import { ExternalLink, Merge } from "lucide-react";
+import { Code, ExternalLink } from "lucide-react";
 import { ProjectCardProps } from "@/app/types";
 
 export default function ProjectCard({ project, index }: ProjectCardProps) {
@@ -39,9 +39,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
 
         <div aria-hidden="true" className="border-t border-white/10 pt-4">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-xs text-gray-400 transition-colors">
-              Explore project
-            </span>
+            
 
             <a
               href={project.href}
@@ -50,10 +48,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
               aria-label={`${project.name}: ${project.description}. Opens in a new tab.`}
               className={`ml-auto relative flex cursor-pointer flex-col overflow-hidden ${project.colors.border}  transition-all duration-500 `}
             >
-              <Merge
-                size={18}
-                className={`text-gray-400 transition-all duration-300 ${project.colors.arrow}`}
-              />
+              <Code size={18} className={`text-gray-400 transition-all duration-300 ${project.colors.arrow}`} />
             </a>
 
             <a
@@ -68,13 +63,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
             </a>
 
           </div>
-          <div className="flex flex-wrap gap-2 pt-4 ">
-            {project.technologies.map((tech) => (
-              <span key={tech} className="text-xs text-gray-500">
-                {tech}
-              </span>
-            ))}
-          </div>
+          
         </div>
       </div>
     </div>

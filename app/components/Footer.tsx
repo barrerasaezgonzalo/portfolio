@@ -2,7 +2,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, BookCheck, Merge, UserRound } from "lucide-react";
+import { ArrowUpRight, BookCheck, Code, UserRound } from "lucide-react";
 
 export default function Footer() {
   const [resumeOpen, setResumeOpen] = useState(false);
@@ -25,7 +25,7 @@ export default function Footer() {
           aria-label="GitHub profile (opens in a new tab)"
           className="flex cursor-pointer sm:ml-auto items-center gap-2 rounded-lg border border-white/15 bg-white/5 px-5 py-2.5 text-sm text-gray-300 transition-all hover:border-white/40 hover:bg-white/10 hover:text-white focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-sky-300"
         >
-          <Merge size={17} aria-hidden="true" />
+          <Code size={17} aria-hidden="true" className="cursor-pointer" />
           GitHub
           <ArrowUpRight size={14} aria-hidden="true" />
         </a>

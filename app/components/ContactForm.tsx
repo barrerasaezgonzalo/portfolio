@@ -57,7 +57,7 @@ export default function ContactForm() {
             aria-invalid={Boolean(errors.name)}
             aria-describedby={errors.name ? "name-error" : undefined}
             onChange={() => clearError("name")}
-            className="mt-4 w-full cursor-pointer rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-orange-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-orange-400"
+            className="mt-4 w-full rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-orange-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-orange-400"
           />
           {errors.name && (
             <p
@@ -102,7 +102,7 @@ export default function ContactForm() {
             aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? "email-error" : undefined}
             onChange={() => clearError("email")}
-            className="mt-4 w-full cursor-pointer rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-violet-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-violet-400"
+            className="mt-4 w-full rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-violet-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-violet-400"
           />
           {errors.email && (
             <p
@@ -146,7 +146,7 @@ export default function ContactForm() {
             aria-invalid={Boolean(errors.message)}
             aria-describedby={errors.message ? "message-error" : undefined}
             onChange={() => clearError("message")}
-            className="mt-4 w-full cursor-pointer rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-emerald-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-emerald-400"
+            className="mt-4 w-full rounded border border-white/15 bg-white/5 px-3 py-3 text-sm text-white outline-none focus:border-emerald-400 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-emerald-400"
           />
           {errors.message && (
             <p
@@ -169,7 +169,7 @@ export default function ContactForm() {
             </div>
           </div>
 
-          <h3 className="font-semibold text-white">Lets connect</h3>
+          <h3 className="font-semibold text-white">Let's connect</h3>
           <p className="mt-1 text-xs text-sky-400">SEND MESSAGE</p>
 
           <button
@@ -177,7 +177,7 @@ export default function ContactForm() {
             disabled={sending}
             className="mt-4 flex w-full cursor-pointer items-center justify-center gap-2 rounded border border-sky-400/40 bg-sky-400/10 px-4 py-3 text-sm text-sky-300 transition-all hover:bg-sky-400/20 focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-sky-300 disabled:cursor-not-allowed disabled:opacity-60"
           >
-            {sending ? "Opening email..." : "Send message"}
+            {sending ? "Sending..." : "Send message"}
             <ArrowUpRight size={16} aria-hidden="true" />
           </button>
         </div>

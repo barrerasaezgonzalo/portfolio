@@ -18,13 +18,14 @@ export const projects: Project[] = [
       arrow: "group-hover:text-orange-400",
     },
     href: "https://github.com/barrerasaezgonzalo/rise",
-    technologies: ["Artificial Intelligence", "TypeScript", "Lucide", "React"],
+ 
+
   },
   {
     name: "Talo",
     description:
       "Transforms any learning goal into a structured, personalized course using artificial intelligence.",
-    category: "AI-powered learning platform.",
+    category: "AI-powered learning platform",
     icon: BrainCircuit,
     url: "https://talo-plum.vercel.app/login",
     colors: {
@@ -36,7 +37,8 @@ export const projects: Project[] = [
       arrow: "group-hover:text-emerald-300",
     },
     href: "https://github.com/barrerasaezgonzalo/talo",
-    technologies: ["Next", "REST APIs", "Vercel", "Tailwind CSS"],
+ 
+
   },
   {
     name: "Refine",
@@ -54,7 +56,8 @@ export const projects: Project[] = [
       arrow: "group-hover:text-indigo-300",
     },
     href: "https://github.com/barrerasaezgonzalo/refine",
-    technologies: ["Local Storage", "Optimistic UI", "React Context API"],
+   
+
   },
   {
     name: "Password Security API",
@@ -72,7 +75,7 @@ export const projects: Project[] = [
       arrow: "group-hover:text-blue-400",
     },
     href: "https://github.com/barrerasaezgonzalo/password-security-api",
-    technologies: ["Python", "FastAPI", "Pydantic", "uvicorn"],
+   
   },
 ];
 
