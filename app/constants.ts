@@ -8,6 +8,7 @@ export const projects: Project[] = [
       "A personal wellness application that turns how you feel into small, concrete, and realistic actions.",
     category: "AI-personal Wellness ",
     icon: TrendingUp,
+    url: "https://rise-inky-rho.vercel.app/login",
     colors: {
       background: "from-orange-500/25 to-amber-500/5",
       border: "hover:border-orange-500/70",
@@ -25,6 +26,7 @@ export const projects: Project[] = [
       "Transforms any learning goal into a structured, personalized course using artificial intelligence.",
     category: "AI-powered learning platform.",
     icon: BrainCircuit,
+    url: "https://talo-plum.vercel.app/login",
     colors: {
       background: "from-emerald-500/20 to-lime-500/5",
       border: "hover:border-emerald-400/60",
@@ -42,6 +44,7 @@ export const projects: Project[] = [
       "Refinement tool designed to help users transform incomplete ideas into clear and actionable prompts.",
     category: "Turn rough ideas into better prompts",
     icon: Sparkles,
+    url: "https://refine-steel.vercel.app/",
     colors: {
       background: "from-indigo-500/20 to-purple-500/5",
       border: "hover:border-indigo-400/60",
@@ -59,6 +62,7 @@ export const projects: Project[] = [
       "A REST API that generates cryptographically secure passwords and evaluates password strength.",
     category: "Backend & Security",
     icon: ShieldCheck,
+    url: "https://password-security-api-r0y8.onrender.com/",
     colors: {
       background: "from-blue-500/25 to-cyan-500/5",
       border: "hover:border-blue-500/70",
